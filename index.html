@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A premium, interactive image gallery with filtering, lightbox, and smooth animations.">
+    <title>Aura | Premium Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header>
+        <div class="container">
+            <h1>Aura Gallery</h1>
+            <p>Explore curated visual masterpieces</p>
+            
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="abstract">Abstract</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be dynamically managed -->
+                <div class="gallery-item" data-category="nature">
+                    <div class="image-wrapper">
+                        <img src="img1.png" alt="Misty Forest" loading="lazy">
+                        <div class="overlay">
+                            <span>Nature</span>
+                            <p>Misty Forest</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture">
+                    <div class="image-wrapper">
+                        <img src="img2.png" alt="Cyberpunk City" loading="lazy">
+                        <div class="overlay">
+                            <span>Architecture</span>
+                            <p>Neon City</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="abstract">
+                    <div class="image-wrapper">
+                        <img src="img3.png" alt="Fluid Abstract" loading="lazy">
+                        <div class="overlay">
+                            <span>Abstract</span>
+                            <p>Vibrant Flows</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture">
+                    <div class="image-wrapper">
+                        <img src="img4.png" alt="Minimal Architecture" loading="lazy">
+                        <div class="overlay">
+                            <span>Architecture</span>
+                            <p>Glass Lines</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="abstract">
+                    <div class="image-wrapper">
+                        <img src="img5.png" alt="Geometric Abstract" loading="lazy">
+                        <div class="overlay">
+                            <span>Abstract</span>
+                            <p>Blocks & Colors</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <div class="image-wrapper">
+                        <img src="img6.png" alt="Snow Peaks" loading="lazy">
+                        <div class="overlay">
+                            <span>Nature</span>
+                            <p>Sunset Peaks</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+        
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="Large View">
+            <div class="lightbox-caption">
+                <h3 id="captionTitle"></h3>
+                <span id="captionCategory"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
